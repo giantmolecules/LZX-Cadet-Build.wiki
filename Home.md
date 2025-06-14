@@ -1,4 +1,4 @@
-[[/IMAGES/lzx-modulargrid.png]]
+[[/IMAGES/lzx-modulargrid.png|courtest of Modulargrid.net]]
 Welcome to the LZX-Cadet wiki!
 
 One of the projects I would like to complete this Summer is a full Cadet build. I've been reading through the forum for a few days, and I understand there are a number of challenges mostly regarding unobtainable or rare and expensive obsolete parts. Let's see how this all works out here in 2025. I am putting this initial topic here to organize updates on my progress and to get advice. 
